@@ -1,10 +1,10 @@
-# Contributing to Cartulary
+# Contributing to uncial
 
 Thanks for your interest! Bug reports, ideas, and pull requests are all welcome.
 
 ## Reporting bugs and suggesting features
 
-Use the [issue templates](https://github.com/chris-3345/cartulary/issues/new/choose):
+Use the [issue templates](https://github.com/chris-3345/uncial/issues/new/choose):
 
 - **Bug report:** something is broken :0
 - **Feature request:** an idea or improvement
@@ -14,15 +14,15 @@ Use the [issue templates](https://github.com/chris-3345/cartulary/issues/new/cho
 
 For anything bigger than a small fix, **please open an issue first**
 
-Note that Cartulary is **offline only.** It has no online features for now: no accounts, sync, telemetry, or game databases. PRs that add network features probably won't be accepted until I figure out how I want to do it since I don't have servers.
+Note that uncial is **offline only.** It has no online features for now: no accounts, sync, telemetry, or game databases. PRs that add network features probably won't be accepted until I figure out how I want to do it since I don't have servers.
 
 ## Development setup
 
 You'll need a recent stable [Rust toolchain](https://rustup.rs).
 
 ```sh
-git clone https://github.com/chris-3345/cartulary
-cd cartulary
+git clone https://github.com/chris-3345/uncial
+cd uncial
 cargo run
 ```
 
@@ -77,4 +77,4 @@ Every dependency's license notice is bundled into the app via `CREDITS.txt`, whi
 
 By opening a pull request, you agree that your contribution is licensed under these terms and that you have the right to submit it.
 
-The "Cartulary" name and logo are trademarks (see the [trademark policy](media/TRADEMARKS)). This doesn't affect contributing to this repository; however, forks need their own name and logo.
+The "uncial" name and logo are trademarks (see the [trademark policy](media/TRADEMARKS)). This doesn't affect contributing to this repository; however, forks need their own name and logo.

@@ -7,7 +7,7 @@ body:
       value: |
         This is a priority issue; thank you for bringing it to our attention.
 
-        Third-party notices live in [`CREDITS.txt`](https://github.com/chris-3345/cartulary/blob/main/CREDITS.txt) and in the app under **Third Party Licenses**.
+        Third-party notices live in [`CREDITS.txt`](https://github.com/chris-3345/uncial/blob/main/CREDITS.txt) and in the app under **Third Party Licenses**.
 
   - type: input
     id: component

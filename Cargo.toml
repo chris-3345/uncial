@@ -2,7 +2,7 @@
 name = "uncial"
 version = "0.0.1"
 edition = "2024"
-description = "Nice cross-platform interactive shell"
+description = "Fish-like interactive shell that runs on Win/Mac/Linux"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/chris-3345/uncial"
 readme = "README.md"

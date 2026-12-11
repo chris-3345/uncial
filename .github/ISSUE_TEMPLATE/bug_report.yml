@@ -1,11 +1,11 @@
 name: Bug report
-description: Something in Cartulary is broken or behaving wrong
+description: Something in uncial is broken or behaving wrong
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to report this! Please check the [existing issues](https://github.com/chris-3345/cartulary/issues) first in case it's already been reported.
+        Thanks for taking the time to report this! Please check the [existing issues](https://github.com/chris-3345/uncial/issues) first in case it's already been reported.
 
   - type: textarea
     id: what-happened
@@ -38,7 +38,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Cartulary version
+      label: uncial version
       description: The version you downloaded (e.g. 0.1.0) or the commit hash if you built from source.
     validations:
       required: true

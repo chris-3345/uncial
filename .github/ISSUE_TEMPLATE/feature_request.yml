@@ -5,26 +5,55 @@ body:
   - type: markdown
     attributes:
       value: |
-        Ideas are welcome! One thing to know first: Cartulary is **offline-only** for now, so features that need accounts, syncing, or online game databases are out of scope for the time being.
+        Ideas are welcome! uncial is pre-alpha, so the design is still moving. A few things are out of scope for 0.1:
+
+        - POSIX or bash compatibility (uncial has its own fish-like syntax; this will never be in-scope for uncial)
+        - Running `.fish` scripts or fish plugins unchanged (ditto)
+        - Being a login shell (`chsh`, ditto)
+        - Structured data pipelines, universal variables, a web config UI, plugins (ditto)
+        - Job control on Windows (Ctrl-Z, `fg`, `bg`); `&`, `jobs` and `wait` work everywhere (may be in-scope eventually)
+
 
   - type: textarea
     id: problem
     attributes:
-      label: What problem would this solve?
-      description: What are you trying to do that doesn't work right now?
+      label: What are you trying to do?
+      description: The task or workflow that doesn't work, or takes too much effort, right now.
     validations:
       required: true
 
   - type: textarea
+    id: other-shells
+    attributes:
+      label: How do other shells handle it?
+      description: If fish, zsh, bash, Nushell or PowerShell does this, show how you'd write it there.
+      placeholder: |
+        In fish:
+        string split , $csv
+    validations:
+      required: false
+
+  - type: textarea
     id: solution
     attributes:
-      label: What would you like to happen?
-      description: Describe the feature as you imagine it. Mockups or screenshots from other apps are welcome.
+      label: What would you like uncial to do?
+      description: The command, syntax or behaviour you have in mind.
     validations:
       required: true
+
+  - type: dropdown
+    id: platforms
+    attributes:
+      label: Platforms
+      description: Where would you use this?
+      multiple: true
+      options:
+        - Windows
+        - macOS
+        - Linux
 
   - type: textarea
     id: alternatives
     attributes:
       label: Alternatives or workarounds
-      description: Anything you've tried/other ways this could work.
+      description: Anything you've tried or other ways this could work.

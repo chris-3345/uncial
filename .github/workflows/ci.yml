@@ -23,3 +23,11 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --all-targets -- -D warnings
       - run: cargo test --all-targets
+  credits:
+       runs-on: ubuntu-latest
+       steps:
+          - uses: actions/checkout@v7
+          - uses: dtolnay/rust-toolchain@stable
+          - uses: taiki-e/install-action@cargo-about
+          - run: cargo about generate about.hbs -o CREDITS.txt
+          - run: git add -N CREDITS.txt && git diff --exit-code CREDITS.txt
