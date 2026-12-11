@@ -13,3 +13,13 @@ accepted = [
     "GPL-3.0-or-later",
     "MPL-2.0",
 ]
+
+# Pin Uncial's own license to LICENSE. Without this, cargo-about scans the
+# whole crate for license text and picks up CREDITS.txt itself (it contains
+# the GPL text), so the output depends on the previous output.
+[uncial.clarify]
+license = "GPL-3.0-or-later"
+
+[[uncial.clarify.files]]
+path = "LICENSE"
+checksum = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
