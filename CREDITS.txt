@@ -9,7 +9,7 @@ Do not edit it by hand; regenerate it with:
 
     cargo about generate about.hbs -o CREDITS.txt
 
-A full copy of this third party notices file is also included in each copy of Uncial, in the Third Party Licenses screen.
+A full copy of this third party notices file is also included in each copy of uncial, using the uncial-licenses builtin.
 
 Overview
 --------

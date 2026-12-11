@@ -8,7 +8,14 @@ repository = "https://github.com/chris-3345/uncial"
 readme = "README.md"
 keywords = ["shell", "fish", "terminal", "cli", "windows"]
 categories = ["command-line-utilities"]
-include = ["src/**/*", "LICENSE", "README.md", "CREDITS.txt", "TRADEMARKS.md"]
+include = [
+    "src/**/*",
+    "LICENSE",
+    "README.md",
+    "CREDITS.txt",
+    "media/TRADEMARKS",
+    "media/LICENSE",
+]
 
 [dependencies]
 
