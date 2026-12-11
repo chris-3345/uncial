@@ -1,0 +1,38 @@
+# Trademark Policy
+
+"Uncial" and the Uncial logo are trademarks of chris-3345.
+
+## Licensing
+
+The source code is licensed under the GPLv3 (see `LICENSE`). The terms
+in this file are additional terms under GPLv3 section 7(c) and 7(e):
+modified versions must be marked as different from the original, and
+no rights are granted to use the Uncial name or logo except as
+described below.
+
+The logo and other files in `media/` (including all subfolders) are
+licensed under CC BY-SA 4.0 (see `media/LICENSE`). That license covers
+copyright in the artwork only and grants no trademark rights.
+
+## Allowed without permission
+
+- Referring to the official project by name or logo (articles, reviews,
+  tutorials, links, "works with Uncial").
+- Redistributing unmodified official releases under the Uncial name.
+- Distribution packages (e.g. Linux distros) that apply only
+  changes needed for packaging, compatibility, or security fixes, as long
+  as the core functionality and user-facing behavior are unchanged.
+
+## Not allowed without permission
+
+- Using the name or logo to identify a fork, a substantially modified
+  version, or any derived product.
+- Using the name or logo in a way that suggests endorsement by or
+  affiliation with the Uncial project.
+
+Forks and substantially modified versions must use a different name and
+logo.
+
+## Questions
+
+For permission or questions, open an issue.
