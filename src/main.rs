@@ -3,6 +3,7 @@ mod prompt;
 use reedline::{Reedline, Signal};
 
 use crate::prompt::UncialPrompt;
+use std::io::Write;
 
 const CREDITS: &str = include_str!("../CREDITS.txt");
 
