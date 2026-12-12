@@ -8,4 +8,4 @@ See [TRADEMARKS](media/TRADEMARKS). A logo is planned for once v0.0.1 has releas
 
 
 ## License
-[GPL 3.0 or higher](LICENSE)
+[GPL 3.0 only](LICENSE)

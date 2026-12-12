@@ -13,10 +13,10 @@ A full copy of this third party notices file is also included in each copy of un
 
 Overview
 --------
-GNU General Public License v3.0 or later (1)
+GNU General Public License v3.0 only (1)
 
 ================================================================================
-GNU General Public License v3.0 or later
+GNU General Public License v3.0 only
 ================================================================================
 
 Used by:

@@ -72,7 +72,7 @@ Every dependency's license notice is bundled into the app via `CREDITS.txt`, whi
 
 ## Licensing of contributions
 
-- Code contributions are licensed under the project's license, **[AGPL-3.0-or-later](LICENSE)**.
+- Code contributions are licensed under the project's license, **[GPL-3.0-only](LICENSE)**.
 - Contributions to anything in [`media/`](media) are licensed under **[CC BY-SA 4.0](media/LICENSE)**.
 
 By opening a pull request, you agree that your contribution is licensed under these terms and that you have the right to submit it.

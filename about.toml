@@ -10,7 +10,7 @@ accepted = [
     "OFL-1.1",
     "Unicode-3.0",
     "Zlib",
-    "GPL-3.0-or-later",
+    "GPL-3.0-only",
     "MPL-2.0",
 ]
 
@@ -18,7 +18,7 @@ accepted = [
 # whole crate for license text and picks up CREDITS.txt itself (it contains
 # the GPL text), so the output depends on the previous output.
 [uncial.clarify]
-license = "GPL-3.0-or-later"
+license = "GPL-3.0-only"
 
 [[uncial.clarify.files]]
 path = "LICENSE"
