@@ -18,6 +18,7 @@ include = [
 ]
 
 [dependencies]
+reedline = "0.53.0"
 
 [lints.clippy]
 unwrap_used = "warn"
